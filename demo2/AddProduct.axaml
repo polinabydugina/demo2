@@ -1,0 +1,24 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="demo2.AddProduct"
+        Title="AddProduct">
+  <Grid>    
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Добавление продукта"/>
+
+            <TextBlock Text="Название"></TextBlock>
+            <TextBox x:Name="Name"></TextBox>
+
+            <TextBlock Text="Тип"></TextBlock>
+            <ComboBox x:Name="TypeComboBox"></ComboBox>
+
+            <TextBlock Text="Ширина"></TextBlock>
+            <NumericUpDown x:Name="WidthNumericUpDown" Minimum="0" Maximum="10000"/>
+            <Button Content="Ок" Click="Button_Click" HorizontalAlignment="Center"></Button>
+            <Button Content="Отмена" Click="Button_Click_1" HorizontalAlignment="Center"></Button>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,33 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:data="using:demo2.Data"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="demo2.MainWindow"
+        Title="demo2">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <StackPanel Grid.Row="0" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Margin="20">
+            <TextBlock Text="Список продуктов" FontSize="18" FontWeight="Bold" Margin="0,0,0,15" HorizontalAlignment="Center"/>
+           <DataGrid x:Name="SpisokProd"
+          AutoGenerateColumns="True"
+          Height="300"
+          Background="LightGray">
+</DataGrid>
+            <Button x:Name="AddPrBt" Content="Добавить новый" HorizontalAlignment="Center" Click="AddPrBt_Click" Margin="0,20,0,0" />
+            <Button x:Name="EditPrBt" Content="Редактировать" HorizontalAlignment="Center" Click="EditPrBt_Click"  Margin="0,20,0,0" />
+        </StackPanel>
+        
+        <!--<StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,10">
+            <Button x:Name="listPrWind" IsEnabled="False" Content="Список продуктов" Margin="5"/>
+            <Button x:Name="listUsWind" Click="listUsWind_Click" Content="Список пользователей" Margin="5"/>
+            <Button x:Name="KorzWind" Click="KorzWind_Click" Content="Корзина" Margin="5"/>
+            <Button x:Name="HistWind" Click="HistWind_Click" Content="История покупок" Margin="5"/>
+        </StackPanel>-->
+    </Grid>
+</Window>
